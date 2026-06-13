@@ -1,0 +1,12 @@
+{
+  "name": "rg-member-system",
+  "version": "1.0.0",
+  "description": "睿观生涯教练会员测评系统",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}
